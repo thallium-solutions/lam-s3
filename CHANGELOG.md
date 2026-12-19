@@ -2,6 +2,14 @@
 
 All notable changes to `@lam/s3` are documented here.
 
+## [2.6.0] - 2026-12-19
+
+### Changed
+
+- Requires `lamc` 5.0 (`[compatibility] lamc = ">=5.0, <6"`): the compiler
+  written in Lammergeier. No API change. The test runner checks the same
+  range.
+
 ## [2.5.3] - 2026-11-14
 
 ### Fixed
